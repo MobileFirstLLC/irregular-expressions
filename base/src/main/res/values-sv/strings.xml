@@ -44,7 +44,7 @@
     <string name="name_olde_bold">Fet gammalengelska</string>
     <string name="name_olde">Gammalengelska</string>
     <string name="name_upsidedown">Upp och ned</string>
-    <string name="name_clapclap">Klapp klapp</string>
+    <string name="name_clapclap">Applåder</string>
     <string name="name_organic">Organisk</string>
     <string name="name_strikethrough">Genomstruken</string>
     <string name="name_underlined">Understruken</string>
@@ -65,5 +65,5 @@
     <string name="name_cutout">Urklippt</string>
     <string name="name_regular">Normal</string>
     <string name="name_spongemock">Svampens härmning</string>
-    <string name="name_supertiny">Pytemini</string>
+    <string name="name_supertiny">Pytteliten</string>
 </resources>
